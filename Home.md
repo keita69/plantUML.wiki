@@ -5,7 +5,7 @@
 * 010 ヘッダ、フッダ、メニュー、タブ、ボディ構成  
     * 画面を検討するときに使用するワイヤフレーム。  
    ヘッダ、フッダ、メニュー、タブ、ボディ構成のサンプルです。  
-   ![wireframe010.png](/img/010_wireframe/wireframe010.png)
+   ![wireframe010.png](/wiki/img/010_wireframe/wireframe010.png)
 
 ## 020 ユースケース図
 
