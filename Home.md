@@ -21,6 +21,7 @@
 
 ### gitコミット時に画像ファイルpngを自動で作成する設定手順
 
+
 ##### バッチファイル
 gitから呼び出されるバッチファイルのソースコード。  
 http://yohshiy.blog.fc2.com/blog-entry-185.html
